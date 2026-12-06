@@ -1,0 +1,28 @@
+{
+  "slug": "social-vip-secret-admirer-profile-insights",
+  "name": "Social VIP: Secret Admirer & Profile Insights",
+  "platform": "chrome_extension",
+  "niche": "Chrome Web Store (Manifest V3 Side Panel) • Social Viral Growth",
+  "pitch_summary": "Restores iconic Orkut-style 'Who Viewed My Profile' and 'Secret Admirer' mechanics to Facebook and Instagram via a side panel, leveraging interaction heuristics to drive engagement. Monetizes social curiosity through CronoCoins (Asaas PIX) to unlock visitor identities and grants visible VIP Gold badges to subscribers.",
+  "price_display": "R$ 149,90/mês",
+  "actions": [
+    "calculate_affinity_score",
+    "unlock_visitor_identity",
+    "process_cronocoin_deposit"
+  ],
+  "sample_payload": {
+    "target_profile_id": "fb_1029384756",
+    "visitor_interaction_weight": 0.89,
+    "is_vip_gold_member": true,
+    "cronocoin_balance": 550,
+    "unlock_cost_credits": 50,
+    "last_interaction_type": "story_view_repeat"
+  },
+  "scopes": [
+    "sidePanel",
+    "storage",
+    "identity",
+    "unlimitedStorage"
+  ],
+  "payment_url": "https://buy.stripe.com/6oU00l53X6y6c0sfQD9N038"
+}
